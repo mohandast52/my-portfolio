@@ -13,6 +13,11 @@ module.exports = {
         source: '/wedding-invitation',
         destination: '/wedding-invitation/index.html',
       },
+      // Alternate designs live in public/wedding-invitation/v2, v3, ...
+      {
+        source: '/wedding-invitation/:version(v\\d+)',
+        destination: '/wedding-invitation/:version/index.html',
+      },
     ];
   },
 };
